@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatApp - Friend Requests</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <div class="sidebar">
+        <a href="people you may know.html" class="nav-item">
+            <i class="fas fa-user-plus"></i>
+            <span class="nav-text">People</span>
+        </a>
+        
+        <a href="friends.html" class="nav-item">
+            <i class="fas fa-user-friends"></i>
+            <span class="nav-text">Friends</span>
+        </a>
+        
+        <a href="friends requests.html" class="nav-item active">
+            <i class="fas fa-user-clock"></i>
+            <span class="nav-text">Requests</span>
+        </a>
+        
+        <a href="chats.html" class="nav-item">
+            <i class="fas fa-comments"></i>
+            <span class="nav-text">Chats</span>
+        </a>
+
+        <a onclick="logout()" class="nav-item">
+            <i class="fas fa-sign-out-alt"></i>
+            <span class="nav-text">Logout</span>
+        </a>
+    </div>
+    
+    <!-- Main Content Area -->
+    <div class="main-content">
+        <div class="page-container fade-in">
+            <div class="page-header">
+                <h1><i class="fas fa-user-clock"></i> Friend Requests</h1>
+                <p>pending friend requests</p>
+            </div>
+            
+            <div class="cards-container" id="friendRequest">
+                <!-- Friend requests will be loaded here -->
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="config.js"></script>
+    <script type="module" src="friends requests.js"></script>
+</body>
+</html>
